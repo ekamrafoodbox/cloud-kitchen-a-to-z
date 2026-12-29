@@ -1,0 +1,1 @@
+Actual QR image is provided in the downloadable website ZIP as payment-qr.webp. Upload that binary image to this repository root using GitHub Add file > Upload files, then enable Cloudflare Pages deployment. Do not commit a placeholder as the QR image.
